@@ -1,0 +1,441 @@
+/*Kriztian Mer J. Solmoro*/
+/*CMSC 150: AB-5L*/
+/*CSS Stylesheet*/
+
+/*---------------------------Importing fonts-----------------------------*/
+@font-face {
+  font-family: 'Glacial Indifference';
+  src: url('GlacialIndifference-Regular.otf') format('opentype');
+}
+
+@font-face {
+  font-family: 'Lilita One';
+  src: url('LilitaOne-Regular.ttf') format('truetype');
+}
+
+/*---------------------------Navigation-----------------------------*/
+.navbar-nav .nav-link {
+  font-family: 'Lilita One';
+  font-size: 21px;
+  margin: 15px;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #62903b;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+
+/*---------------------------Home Panel-----------------------------*/
+.home-panel {
+  background-color: #192316;
+  border: none;
+}
+
+.home-panel .card{
+  border: none;
+  box-shadow: none;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-container {
+  width: 100% !important;
+  position: relative;
+  text-align: center;
+  align-content: center;
+  background-color: #192316;
+  border-radius: 30px;
+  padding-top: 30px;
+  padding-bottom: 30px;
+  z-index: 2;
+}
+
+.hero-img {
+  width: 95%;
+  height: 90%;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-left: auto; 
+  margin-right: auto;
+  margin-top: auto;
+
+}
+
+.hero-text {
+  font-family: 'Lilita One';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0; /* Resets default h1 margins */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+h1 {
+  font-size: 100px;
+}
+
+
+.behind {
+  position: relative;
+  margin-bottom: 100px;
+}
+
+.logo-title {
+  position: absolute;
+  bottom: 0;
+  left: 50%;          
+  transform: translate(-50%, 100%); 
+  border-radius: 30px;
+  z-index: 1;         
+}
+
+
+.info {
+  transform: translateY(70%);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+/*---------------------------Projects Panel-----------------------------*/
+.project-panel {
+  text-align: center;
+  background-color: #e9f5be;
+  min-height: 375vh;
+  overflow: hidden;
+}
+
+.project-panel > h2 {
+  margin-top: 40px;
+   font-family: 'Lilita One';
+   font-size: 64px;
+   color:  #192316;
+}
+
+.project-panel > p {
+   font-family: 'Glacial Indifference';
+   font-size: 22px;
+   color:  #192316;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: row;
+  background-color: #192316;
+  padding: 30px;
+  gap: 20px;
+  border-radius: 20px;
+  height: 300px;
+}
+
+.img-box {
+  flex-shrink: 0;
+  height: 200px;
+  width: 300px;
+}
+
+.projectImg {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  
+    object-position: center;
+    display: block;
+    border-radius: 30px;
+}
+
+.project-info {
+  font-family: 'Lilita One';
+  text-align: left;
+  flex-grow: 1;
+}
+
+.project-info h4 {
+  font-size: 30px;
+}
+
+.pollutant-list {
+  font-size: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+  padding-left: 20px;
+  margin-top: 20px;
+}
+
+/*-project accordion-*/
+
+.project-panel .accordion-button {
+  padding: 20px;
+  font-size: 25px; 
+  font-family: 'Lilita One';
+  background-color: #192316;
+  color: white;        
+ 
+}
+
+.project-panel .accordion-button:hover {
+  background-color: #03a791;
+  color: white;
+  }
+
+.project-panel .accordion-button:not(.collapsed) {
+  background-color: #03a791;
+  color: white;
+}
+
+.project-panel .accordion-item {
+  background-color: white;
+}
+
+/*---------------------------Solver Panel-----------------------------*/
+.solver-panel {
+  background-color: #192316;
+  min-height: 200vh;
+}
+
+/*--Checkbox--*/
+.checkbox-panel {
+  background-color: #e9f5be;
+}
+
+.checkbox-panel h4 {
+  color: #192316;
+  font-family: 'Lilita One';
+  font-size: 30px;
+}
+
+#userInput .shiny-options-group label {
+  font-family: 'Glacial Indifference' !important;
+  font-size: 17px;
+  color: #192316;
+}
+
+#userInput .shiny-options-group label:hover {
+  color: #62903b;
+  transition: color 0.3s ease;
+  cursor: pointer;
+}
+
+.checkbox-panel input[type="checkbox"]:checked {
+    background-color: #62903b;
+    border-color: #62903b;
+}
+
+.checkbox-panel input[type="checkbox"]:focus {
+    border-color: #62903b;
+    box-shadow: 0 0 0 0.25rem rgba(98, 144, 59, 0.25);
+}
+
+/*tablinks*/
+
+.nav-tabs {
+    border-bottom: 2px solid #e9f5be; 
+    margin-bottom: 15px;
+}
+
+.nav-tabs .nav-link {
+    font-family: 'Lilita One', sans-serif; 
+    font-size: 1.1rem;
+    color: #bbbbbb;       
+    background-color: transparent;   
+    border: none;        
+    margin-right: 5px;              
+}
+
+.nav-tabs .nav-link:hover {
+    color: #ffffff;       
+    background-color: #62903b; 
+    border-radius: 5px 5px 0 0;      
+}
+
+
+.nav-tabs .nav-link.active {
+    background-color: #e9f5be; 
+    color: #192316 !important;              
+    border: none;
+    border-radius: 5px 5px 0 0;           
+}
+
+/*-Buttons-*/
+.btn {
+  background-color: #192316;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  font-family: 'Lilita One';
+  font-size: 17px;
+}
+
+.btn:hover {
+  background-color: #62903b;
+  transition: background-color 0.3s ease;
+}
+
+/*--Cost Breakdown--*/
+
+#cost_breakdown th {
+    font-family: 'Lilita One', sans-serif; 
+    background-color: #e9f5be;
+    font-size: 25px;       
+    color: #192316;          
+    letter-spacing: 1px;
+}
+
+#cost_breakdown td {
+    font-family: 'Glacial Indifference'; 
+    background-color: #e9f5be;
+    font-size: 20px;       
+    color: #192316;          
+    letter-spacing: 1px;
+}
+
+#cost_breakdown {
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+#cost_breakdown th:first-child {
+    border-top-left-radius: 15px;
+}
+
+#cost_breakdown th:last-child {
+    border-top-right-radius: 15px;
+}
+
+#cost_breakdown tr:last-child td:first-child {
+    border-bottom-left-radius: 15px;
+}
+
+#cost_breakdown tr:last-child td:last-child {
+    border-bottom-right-radius: 15px;
+}
+
+/*-Matrices-*/
+table.dataTable thead th {
+  font-family: 'Lilita One', sans-serif !important;
+  font-size: 20px;
+  color: #e9f5be;
+  background-color: #192316; /* Dark Green Background */
+  border-bottom: 2px solid #62903b ;
+  text-align: center;
+}
+
+table.dataTable tbody td {
+    color: #e9f5be;
+    background-color: #192316;
+    border: 1px solid #e9f5be; /* Grid Lines */
+    font-family: 'Glacial Indifference'; /* Monospace is good for matrices */
+}
+
+/*-Cards-*/
+.solver-panel .card {
+  background-color:#e9f5be;
+  border:none;
+}
+
+.solver-panel .card .card-header{
+  background-color:#62903b;
+  color: #e9f5be;
+  font-family: 'Lilita One';
+  font-size: 25px;
+}
+
+#status_msg {
+  font-family: 'Lilita One';
+  font-size: 30px;
+  color: #192316;
+  border-color: #192316;
+  border-width: 2px;
+}
+
+/*-solver accordion-*/
+.solver-panel .accordion-button {
+  padding: 20px;
+  font-size: 25px; 
+  font-family: 'Lilita One';
+  background-color: #192316;
+  color: white;        
+ 
+}
+
+.solver-panel .accordion-button:hover {
+  background-color: #1a3115;
+  color: white;
+  }
+
+.solver-panel .accordion-button:not(.collapsed) {
+  background-color: #1a3115;
+  color: white;
+}
+
+.solver-panel .accordion-item {
+  background-color: #1a3115;
+}
+
+/*Pollutants tab*/
+.infeasible_msg {
+  font-family: "Lilita One";
+  font-size: 30px;
+  color: #192316;
+}
+
+#target_table th {
+    font-family: 'Lilita One', sans-serif; 
+    background-color: #e9f5be;
+    font-size: 25px;       
+    color: #192316;          
+    letter-spacing: 1px;
+}
+
+#target_table td {
+    font-family: 'Glacial Indifference'; 
+    background-color: #e9f5be;
+    font-size: 20px;       
+    color: #192316;          
+    letter-spacing: 1px;
+}
+
+#target_table {
+    border-collapse: separate;
+    border-spacing: 0;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+#target_table th:first-child {
+    border-top-left-radius: 15px;
+}
+
+#target_table th:last-child {
+    border-top-right-radius: 15px;
+}
+
+#target_table tr:last-child td:first-child {
+    border-bottom-left-radius: 15px;
+}
+
+#target_table tr:last-child td:last-child {
+    border-bottom-right-radius: 15px;
+}
+
+.target_mitigation h5 {
+  font-family: 'Lilita One';
+  font-size: 25px;
+  text-align: center;
+  color: #192316;
+  border-bottom: 2px solid #192316;
+}
+
+
+
+
+
+
